@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shop</title>
+<meta name="description" content="Shop the collection.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https: http://localhost:*; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="store.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1 class="brand" id="brand">Shop</h1>
+    <span class="spacer"></span>
+    <a class="account" id="account" href="account.html" hidden>Account</a>
+    <button type="button" class="cart-btn" id="cartOpen" hidden>Cart <span class="count" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h2 id="heroTitle">New in</h2>
+    <p id="tagline"></p>
+  </section>
+  <div class="tools">
+    <div class="chips" id="chips" role="group" aria-label="Categories"></div>
+    <label>Sort
+      <select id="sort">
+        <option value="featured">Featured</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="name">Name</option>
+      </select>
+    </label>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer class="foot"><div class="wrap" id="foot"></div></footer>
+
+<div class="overlay" id="overlay" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-labelledby="cartTitle">
+  <header><h2 id="cartTitle">Your cart</h2><button type="button" class="x" id="cartClose" aria-label="Close cart">×</button></header>
+  <div class="items" id="items"></div>
+  <footer>
+    <div class="total"><span>Total</span><span id="cartTotal">0.00</span></div>
+    <p class="note" id="cartNote">Shipping and discount codes are added at checkout.</p>
+    <p class="err" id="cartErr" hidden></p>
+    <button type="button" class="btn main" id="checkout">Checkout</button>
+  </footer>
+</aside>
+
+<script src="config.js?v=1"></script>
+<script src="firebase-load.js?v=1"></script>
+<script src="store.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Set up your shop</title>
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="stylesheet" href="build-kit.css?v=1">
+</head>
+<body>
+<main class="bk-page">
+  <h1>Set up your shop</h1>
+  <p>Put your product photos in this folder's <code>products</code> folder first. Fill in the form, download config.js, and upload it with the shop.</p>
+  <p><b>Nothing secret goes here.</b> Your Stripe secret key lives only in your server's settings (see the server's README). Price ids, Payment Links and the Firebase web config are public by design.</p>
+  <div id="builder"></div>
+</main>
+<script src="config.js"></script>
+<script src="build-kit.js?v=1"></script>
+<script src="setup.js?v=1"></script>
+</body>
+</html>

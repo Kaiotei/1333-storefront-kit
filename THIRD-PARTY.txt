@@ -1,0 +1,6 @@
+Third-party parts of Storefront Kit
+===================================
+
+Firebase JavaScript SDK 9.22.0 (app + auth, loaded from gstatic.com with integrity checks, only with accounts). Apache License 2.0. https://firebase.google.com
+Server (StorefrontKit-server): express 4.22.3, cors 2.8.6, helmet 7.2.0, express-rate-limit 6.11.2 (MIT); dotenv 16.6.1 (BSD-2-Clause); stripe 14.25.0 (MIT); pg 8.22.0 (MIT); firebase-admin 14.5.0 (Apache 2.0); nodemailer 10.0.13 (MIT-0). Exact versions in its package-lock.json.
+The example products in products/ are simple drawings made for this package. Replace them with your own.

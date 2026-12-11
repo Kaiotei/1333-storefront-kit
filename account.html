@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your account</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.gstatic.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https: http://localhost:*; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="store.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1 class="brand"><a id="home" href="./" style="color:inherit;text-decoration:none">Shop</a></h1>
+  </div>
+</header>
+<main class="panel">
+  <section id="off" hidden>
+    <p class="note">Customer accounts are not set up for this shop yet.</p>
+  </section>
+  <section id="signin" hidden>
+    <h2>Sign in</h2>
+    <p class="note">See your orders. Use the email you shop with.</p>
+    <form class="form" id="form">
+      <input type="email" id="email" autocomplete="email" placeholder="Email" required>
+      <input type="password" id="pass" autocomplete="current-password" placeholder="Password" minlength="8" required>
+      <button class="btn main" type="submit" id="go">Sign in</button>
+      <button class="btn alt" type="button" id="create">Create an account</button>
+    </form>
+    <button class="linkbtn" type="button" id="reset">Forgot your password?</button>
+    <p class="err" id="err" hidden></p>
+  </section>
+  <section id="me" hidden>
+    <h2>Your orders</h2>
+    <p class="note" id="who"></p>
+    <div id="orders"><p class="note">Loading your orders...</p></div>
+    <button class="btn alt" type="button" id="out">Sign out</button>
+  </section>
+</main>
+<script src="config.js?v=1"></script>
+<script src="firebase-load.js?v=1"></script>
+<script src="account.js?v=1"></script>
+</body>
+</html>
